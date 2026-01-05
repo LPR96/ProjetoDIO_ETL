@@ -1,0 +1,19 @@
+1 - Criar uma api key:
+https://platform.openai.com/settings/organization/api-keys
+
+2 - Copiar a key criada e colocar numa variável no python:
+openai_api_key = 'chave'
+
+3 - Criar um chat completion:
+https://platform.openai.com/docs/api-reference/chat/create
+
+**Copiar só o código da função completion
+- "role developer" é para esclarecer ao prompt alguma coisa, por exemplo que vai ser um especialista em alguma coisa
+- "role user" é para esclarecer ao usuário alguma coisa, por exemplo criar uma mensagem sobre algum assunto
+
+4 - Pegar a resposta do prompt com o código do cuadro response no link do passo 3:
+Criar uma variável o python e colocar a resposta, exemplo:
+responseChatGPT = completion.choices[0].message.content.strip("\"")
+
+**O código anterior pega o conteúdo da primeira resposta do prompt ChatGPT
+**strip('\"') é ára eliminar as "" que aparecem na mendagem gerado pelo prompt

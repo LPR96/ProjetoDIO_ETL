@@ -1,0 +1,62 @@
+[
+  {
+    "User_ID": 1,
+    "nome": "Ana Silva",
+    "conta": "12345-6",
+    "cartao": "4532-XXXX-XXXX-1122"
+  },
+  {
+    "User_ID": 2,
+    "nome": "Bruno Oliveira",
+    "conta": "23456-7",
+    "cartao": "5412-XXXX-XXXX-3344"
+  },
+  {
+    "User_ID": 3,
+    "nome": "Carla Santos",
+    "conta": "34567-8",
+    "cartao": "4011-XXXX-XXXX-5566"
+  },
+  {
+    "User_ID": 4,
+    "nome": "Diego Pereira",
+    "conta": "45678-9",
+    "cartao": "5222-XXXX-XXXX-7788"
+  },
+  {
+    "User_ID": 5,
+    "nome": "Elena Costa",
+    "conta": "56789-0",
+    "cartao": "4916-XXXX-XXXX-9900"
+  },
+  {
+    "User_ID": 6,
+    "nome": "Fábio Rodrigues",
+    "conta": "67890-1",
+    "cartao": "5544-XXXX-XXXX-1234"
+  },
+  {
+    "User_ID": 7,
+    "nome": "Gisele Almeida",
+    "conta": "78901-2",
+    "cartao": "4111-XXXX-XXXX-5678"
+  },
+  {
+    "User_ID": 8,
+    "nome": "Hugo Souza",
+    "conta": "89012-3",
+    "cartao": "5105-XXXX-XXXX-9012"
+  },
+  {
+    "User_ID": 9,
+    "nome": "Isabela Martins",
+    "conta": "90123-4",
+    "cartao": "4556-XXXX-XXXX-3456"
+  },
+  {
+    "User_ID": 10,
+    "nome": "João Lima",
+    "conta": "01234-5",
+    "cartao": "5321-XXXX-XXXX-7890"
+  }
+]
